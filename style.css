@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  margin: 0;
+  color: #1e293b;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 15px;
+}
+
+h1 {
+  color: #2563eb;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px #0001;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 11px;
+  margin-top: 7px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 7px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.hari {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.hari a {
+  padding: 10px 15px;
+  background: #e2e8f0;
+  color: #334155;
+  text-decoration: none;
+  border-radius: 7px;
+}
+
+.hari .active {
+  background: #2563eb;
+  color: white;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background: #eff6ff;
+}
+
+.edit,
+.hapus,
+.batal {
+  padding: 7px 10px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.edit {
+  background: #dbeafe;
+  color: blue;
+}
+
+.hapus {
+  background: #fee2e2;
+  color: red;
+}
+
+.batal {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 10px;
+  }
+
+  th,
+  td {
+    font-size: 12px;
+    padding: 8px;
+  }
+}
